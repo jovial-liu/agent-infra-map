@@ -11,18 +11,18 @@ const publicPath = (path: string) => `${publicBasePath}${path}`;
 export const metadata: Metadata = {
   metadataBase: new URL(publicOrigin),
   title: 'Agent Infra Map — Small tools. Stronger agents.',
-  description: 'Explore 19 local-first open-source tools and five proven workflows for building, debugging, securing, testing, and handing off AI-agent systems.',
+  description: 'Explore 20 local-first open-source tools and six proven workflows for building, debugging, securing, testing, and handing off AI-agent systems.',
   alternates: { canonical: publicPath('/') },
   openGraph: {
     title: 'Agent Infra Map',
-    description: '19 local-first tools. 5 proven workflows.',
+    description: '20 local-first tools. 6 proven workflows.',
     type: 'website',
-    images: [{ url: publicPath('/og.png'), width: 1730, height: 909, alt: 'Agent Infra Map — 19 local-first tools and 5 proven workflows' }],
+    images: [{ url: publicPath('/og.png'), width: 1730, height: 909, alt: 'Agent Infra Map — 20 local-first tools and 6 proven workflows' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Agent Infra Map',
-    description: '19 local-first tools. 5 proven workflows.',
+    description: '20 local-first tools. 6 proven workflows.',
     images: [publicPath('/og.png')],
   },
 };

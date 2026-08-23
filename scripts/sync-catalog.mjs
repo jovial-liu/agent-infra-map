@@ -10,7 +10,7 @@ const catalog = await response.json();
 if (!Array.isArray(catalog.projects) || !Array.isArray(catalog.recipes)) {
   throw new Error('Catalog must contain projects and recipes arrays');
 }
-if (catalog.projects.length < 19 || catalog.recipes.length < 5) {
+if (catalog.projects.length < 20 || catalog.recipes.length < 6) {
   throw new Error('Catalog is unexpectedly smaller than the deployed baseline');
 }
 

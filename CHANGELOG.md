@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.2.0
+
+- Add Traceproof as the 20th local-first tool.
+- Add the Agent Run Review workflow as the sixth recipe.
+- Refresh catalog data, metadata, contract baselines, and social preview artwork.
+
+## 0.1.0
+
+- Launch the interactive Agent Infra Map with search, filters, commands, recipes, and public GitHub Pages deployment.
