@@ -4,7 +4,7 @@
 
 An interactive map of focused open-source infrastructure for AI-agent workflows. Search 19 local-first tools, filter by the problem you are solving, copy a runnable command, or follow one of five evidence-producing recipes.
 
-[Browse the canonical catalog](https://github.com/jovial-liu/awesome-agent-infra) · [Report a catalog gap](https://github.com/jovial-liu/agent-infra-map/issues/new)
+[Open the interactive map](https://jovial-liu.github.io/agent-infra-map/) · [Browse the canonical catalog](https://github.com/jovial-liu/awesome-agent-infra) · [Report a catalog gap](https://github.com/jovial-liu/agent-infra-map/issues/new)
 
 ## Why this exists
 
