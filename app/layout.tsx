@@ -6,8 +6,10 @@ const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
 const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://agent-infra-map.aj8049020.chatgpt.site'),
   title: 'Agent Infra Map — Small tools. Stronger agents.',
   description: 'Explore 19 local-first open-source tools and five proven workflows for building, debugging, securing, testing, and handing off AI-agent systems.',
+  alternates: { canonical: '/' },
   openGraph: {
     title: 'Agent Infra Map',
     description: '19 local-first tools. 5 proven workflows.',
