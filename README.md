@@ -1,10 +1,34 @@
 # Agent Infra Map
 
-Interactive website for [awesome-agent-infra](https://github.com/jovial-liu/awesome-agent-infra): 19 focused, local-first tools and five reproducible workflows for building, debugging, securing, testing, and handing off AI-agent systems.
+![Agent Infra Map — 19 local-first tools and 5 proven workflows](./public/og.png)
+
+An interactive map of focused open-source infrastructure for AI-agent workflows. Search 19 local-first tools, filter by the problem you are solving, copy a runnable command, or follow one of five evidence-producing recipes.
+
+[Browse the canonical catalog](https://github.com/jovial-liu/awesome-agent-infra) · [Report a catalog gap](https://github.com/jovial-liu/agent-infra-map/issues/new)
+
+## Why this exists
+
+Agent tooling is noisy. The useful unit is often not another platform—it is a small command that answers one question and leaves behind an artifact a human or another agent can inspect.
+
+Agent Infra Map makes those tools discoverable without analytics, accounts, or a hidden backend.
+
+## Features
+
+- Instant full-text search across names, problems, artifacts, and keywords
+- Category filters generated from the catalog rather than hard-coded UI
+- Copy-ready commands for every project and workflow
+- Five ordered recipes for release safety, MCP development, handoffs, privacy, and CLI maintenance
+- Responsive, keyboard-friendly interface with reduced-motion support
+- Social preview metadata and an original Open Graph image
+- Contract tests that reject broken recipes and malformed catalog entries
 
 ## Run locally
 
+Requires Node.js 22.13 or newer.
+
 ```bash
+git clone https://github.com/jovial-liu/agent-infra-map.git
+cd agent-infra-map
 npm install
 npm run dev
 ```
@@ -15,13 +39,37 @@ Open <http://localhost:3000>.
 
 ```bash
 npm run check
+npm audit --omit=dev
 ```
 
-The check runs catalog contract tests, ESLint, TypeScript, and the production build.
+The quality gate runs catalog contract tests, ESLint, TypeScript, and a production vinext build. Runtime dependencies currently audit with zero known vulnerabilities.
 
 ## Catalog source
 
-`app/catalog.json` is a deployment snapshot of the machine-readable catalog maintained in `awesome-agent-infra`. Update the snapshot whenever the upstream catalog changes.
+`app/catalog.json` is a deployment snapshot of the machine-readable catalog maintained in [awesome-agent-infra](https://github.com/jovial-liu/awesome-agent-infra/blob/main/catalog.json).
+
+Refresh it with:
+
+```bash
+npm run sync-catalog
+npm test
+```
+
+The sync command validates the upstream shape before replacing the local snapshot.
+
+## Project layout
+
+```text
+app/page.tsx          search, filters, cards, and recipes
+app/catalog.json      deployable catalog snapshot
+app/globals.css       responsive editorial UI
+tests/                catalog contract tests
+public/og.png         social preview artwork
+```
+
+## Contributing
+
+Catalog additions belong in [awesome-agent-infra](https://github.com/jovial-liu/awesome-agent-infra). Interface, accessibility, and deployment improvements are welcome here; see [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## License
 

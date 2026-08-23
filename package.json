@@ -10,10 +10,16 @@
     "build": "vinext build",
     "start": "vinext start",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "sync-catalog": "node scripts/sync-catalog.mjs",
     "test": "node --test tests/*.test.mjs",
     "typecheck": "tsc --noEmit",
     "check": "npm test && npm run lint && npm run typecheck && npm run build"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jovial-liu/agent-infra-map.git"
+  },
+  "license": "MIT",
   "dependencies": {
     "next": "16.3.2",
     "react": "19.2.6",
