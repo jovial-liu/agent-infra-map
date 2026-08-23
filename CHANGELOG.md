@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0
+
+- Add Falsegreen as the 21st local-first tool.
+- Add the GitHub CI Trust workflow as the seventh recipe.
+- Refresh catalog data, metadata, contract baselines, and social preview artwork.
+
 ## 0.2.0
 
 - Add Traceproof as the 20th local-first tool.

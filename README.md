@@ -1,8 +1,8 @@
 # Agent Infra Map
 
-![Agent Infra Map — 20 local-first tools and 6 proven workflows](./public/og.png)
+![Agent Infra Map — 21 local-first tools and 7 proven workflows](./public/og.png)
 
-An interactive map of focused open-source infrastructure for AI-agent workflows. Search 20 local-first tools, filter by the problem you are solving, copy a runnable command, or follow one of six evidence-producing recipes.
+An interactive map of focused open-source infrastructure for AI-agent workflows. Search 21 local-first tools, filter by the problem you are solving, copy a runnable command, or follow one of seven evidence-producing recipes.
 
 [Open the interactive map](https://jovial-liu.github.io/agent-infra-map/) · [Browse the canonical catalog](https://github.com/jovial-liu/awesome-agent-infra) · [Report a catalog gap](https://github.com/jovial-liu/agent-infra-map/issues/new)
 
@@ -17,7 +17,7 @@ Agent Infra Map makes those tools discoverable without analytics, accounts, or a
 - Instant full-text search across names, problems, artifacts, and keywords
 - Category filters generated from the catalog rather than hard-coded UI
 - Copy-ready commands for every project and workflow
-- Six ordered recipes for release safety, MCP development, run review, handoffs, privacy, and CLI maintenance
+- Seven ordered recipes for release safety, MCP development, run review, handoffs, privacy, CLI maintenance, and GitHub CI trust
 - Responsive, keyboard-friendly interface with reduced-motion support
 - Social preview metadata and an original Open Graph image
 - Contract tests that reject broken recipes and malformed catalog entries
