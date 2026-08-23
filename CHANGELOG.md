@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+
+- Add Hookmatrix as the 22nd local-first tool.
+- Add Worktree Proof as the eighth recipe.
+- Refresh catalog data, metadata, baselines, and social preview artwork.
+
 ## 0.3.0
 
 - Add Falsegreen as the 21st local-first tool.

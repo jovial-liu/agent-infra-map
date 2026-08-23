@@ -7,7 +7,7 @@ const catalog = JSON.parse(
 );
 
 test('catalog entries are unique and runnable', () => {
-  assert.ok(catalog.projects.length >= 21);
+  assert.ok(catalog.projects.length >= 22);
   assert.equal(new Set(catalog.projects.map(({ slug }) => slug)).size, catalog.projects.length);
 
   for (const project of catalog.projects) {
@@ -22,7 +22,7 @@ test('catalog entries are unique and runnable', () => {
 
 test('every recipe references cataloged projects', () => {
   const projects = new Set(catalog.projects.map(({ slug }) => slug));
-  assert.ok(catalog.recipes.length >= 7);
+  assert.ok(catalog.recipes.length >= 8);
 
   for (const recipe of catalog.recipes) {
     assert.ok(recipe.steps.length >= 2);
